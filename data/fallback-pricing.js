@@ -9,11 +9,11 @@
  * current Azure pricing. For the most accurate pricing,
  * the application will attempt to use the Azure Retail Prices API.
  * 
- * Last updated: November 8, 2026
+ * Last updated: November 15, 2026
  */
 
 const FALLBACK_PRICING_DATA = {
-  "lastUpdated": "2026-11-08T04:50:32.472Z",
+  "lastUpdated": "2026-11-15T05:11:20.535Z",
   "virtualMachines": {
     "eastus": {
       "dsv3": {
